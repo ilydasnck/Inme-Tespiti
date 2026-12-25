@@ -1,0 +1,47 @@
+
+==============================================================================
+📊 TEST GRUBU 1 TEST SONUÇLARI (Toplam Vaka: 200)
+==============================================================================
+🎯 SEGMENTASYON METRİKLERİ (Piksel Örtüşüm Başarısı):
+  • İskemik İnme IoU : %85.22  |  Dice (F1): %86.28
+  • Kanama İnme IoU  : %90.76  |  Dice (F1): %92.22
+  • Lezyon Mean IoU  : %77.21
+
+🩺 BİNARY İNME TESPİTİ (Hasta/Sağlıklı Ayrımı):
+  • Doğruluk (Accuracy)     : %85.50 (171/200)
+  • Duyarlılık (Sensitivity): %84.13 (Hasta olanı yakalama)
+  • Özgüllük (Specificity)  : %86.13 (Sağlıklıya lezyon uydurmama)
+  • F1-Skoru                : %78.52
+  • Karmaşıklık Matrisi     : TP=53, TN=118, FP=19, FN=10
+
+
+==============================================================================
+📊 TEST GRUBU 2 TEST SONUÇLARI (Toplam Vaka: 100)
+==============================================================================
+🎯 SEGMENTASYON METRİKLERİ (Piksel Örtüşüm Başarısı):
+  • İskemik İnme IoU : %66.52  |  Dice (F1): %70.40
+  • Kanama İnme IoU  : %88.25  |  Dice (F1): %91.79
+  • Lezyon Mean IoU  : %57.89
+
+🩺 BİNARY İNME TESPİTİ (Hasta/Sağlıklı Ayrımı):
+  • Doğruluk (Accuracy)     : %84.00 (84/100)
+  • Duyarlılık (Sensitivity): %84.00 (Hasta olanı yakalama)
+  • Özgüllük (Specificity)  : %0.00 (Sağlıklıya lezyon uydurmama)
+  • F1-Skoru                : %91.30
+  • Karmaşıklık Matrisi     : TP=84, TN=0, FP=0, FN=16
+
+
+==============================================================================
+📊 GENEL TEST RAPORU (300 VAKA) TEST SONUÇLARI (Toplam Vaka: 300)
+==============================================================================
+🎯 SEGMENTASYON METRİKLERİ (Piksel Örtüşüm Başarısı):
+  • İskemik İnme IoU : %78.99  |  Dice (F1): %80.99
+  • Kanama İnme IoU  : %89.92  |  Dice (F1): %92.08
+  • Lezyon Mean IoU  : %70.77
+
+🩺 BİNARY İNME TESPİTİ (Hasta/Sağlıklı Ayrımı):
+  • Doğruluk (Accuracy)     : %85.00 (255/300)
+  • Duyarlılık (Sensitivity): %84.05 (Hasta olanı yakalama)
+  • Özgüllük (Specificity)  : %86.13 (Sağlıklıya lezyon uydurmama)
+  • F1-Skoru                : %85.89
+  • Karmaşıklık Matrisi     : TP=137, TN=118, FP=19, FN=26
