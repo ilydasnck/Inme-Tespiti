@@ -1,0 +1,49 @@
+=====================================================================================
+🏥 İKİ AŞAMALI HİBRİT KLİNİK KARAR DESTEK SİSTEMİ — DOĞRULAMA VE TEST RAPORU
+=====================================================================================
+
+[VAKA 1: 10189] -> [OK] DOGRU
+  • GERÇEK TEŞHİS          : Normal (İnme Yok)
+  • MODEL TEŞHİSİ (Hibrit) : Normal (İnme Yok / Sağlıklı Beyin Dokusu) (Güven: %92.9)
+  • DOĞRULUK DURUMU        : DOĞRU TAHMİN
+  • 1. Aşama Olasılıkları  : Normal: %92.9 | İskemi: %1.2 | Kanama: %5.8
+  • 2. Aşama Segmentasyon  : BAYPAS EDİLDİ (Sağlıklı doku, false-positive engellendi)
+
+[VAKA 2: 10200] -> [OK] DOGRU
+  • GERÇEK TEŞHİS          : Normal (İnme Yok)
+  • MODEL TEŞHİSİ (Hibrit) : Normal (İnme Yok / Sağlıklı Beyin Dokusu) (Güven: %90.8)
+  • DOĞRULUK DURUMU        : DOĞRU TAHMİN
+  • 1. Aşama Olasılıkları  : Normal: %90.8 | İskemi: %3.5 | Kanama: %5.7
+  • 2. Aşama Segmentasyon  : BAYPAS EDİLDİ (Sağlıklı doku, false-positive engellendi)
+
+[VAKA 3: 10241] -> [OK] DOGRU
+  • GERÇEK TEŞHİS          : İskemik İnme (Tıkanıklık)
+  • MODEL TEŞHİSİ (Hibrit) : İskemik İnme (Tıkanıklık) (Güven: %90.0)
+  • DOĞRULUK DURUMU        : DOĞRU TAHMİN
+  • 1. Aşama Olasılıkları  : Normal: %7.8 | İskemi: %90.0 | Kanama: %2.2
+  • 2. Aşama Segmentasyon  : ÇALIŞTI -> 361 px (%1.89 alan) | SAĞ KESİT (Radyolojik: SOL LOB)
+
+[VAKA 4: 10461] -> [X] YANLIS
+  • GERÇEK TEŞHİS          : İskemik İnme (Tıkanıklık)
+  • MODEL TEŞHİSİ (Hibrit) : Hemorajik İnme (Kanama) (Güven: %73.5)
+  • DOĞRULUK DURUMU        : YANLIŞ TAHMİN
+  • 1. Aşama Olasılıkları  : Normal: %1.5 | İskemi: %25.0 | Kanama: %73.5
+  • 2. Aşama Segmentasyon  : ÇALIŞTI -> 78 px (%0.25 alan) | SOL KESİT (Radyolojik: SAĞ LOB)
+
+[VAKA 5: 10007] -> [OK] DOGRU
+  • GERÇEK TEŞHİS          : Hemorajik İnme (Kanama)
+  • MODEL TEŞHİSİ (Hibrit) : Hemorajik İnme (Kanama) (Güven: %95.8)
+  • DOĞRULUK DURUMU        : DOĞRU TAHMİN
+  • 1. Aşama Olasılıkları  : Normal: %1.5 | İskemi: %2.7 | Kanama: %95.8
+  • 2. Aşama Segmentasyon  : ÇALIŞTI -> 1028 px (%5.31 alan) | SANTRAL / ORTA HAT (Bilateral)
+
+[VAKA 6: 10029] -> [OK] DOGRU
+  • GERÇEK TEŞHİS          : Hemorajik İnme (Kanama)
+  • MODEL TEŞHİSİ (Hibrit) : Hemorajik İnme (Kanama) (Güven: %94.6)
+  • DOĞRULUK DURUMU        : DOĞRU TAHMİN
+  • 1. Aşama Olasılıkları  : Normal: %2.5 | İskemi: %2.9 | Kanama: %94.6
+  • 2. Aşama Segmentasyon  : ÇALIŞTI -> 351 px (%1.77 alan) | SAĞ KESİT (Radyolojik: SOL LOB)
+
+=====================================================================================
+🎯 TEST ÖZETİ: 5/6 Doğru Tahmin (Doğruluk: %83.3)
+=====================================================================================
