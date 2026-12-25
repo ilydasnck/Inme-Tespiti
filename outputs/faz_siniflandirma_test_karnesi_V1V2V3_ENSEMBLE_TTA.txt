@@ -1,0 +1,26 @@
+==============================================================================
+BEYIN BT INME TESPITI — SINIFLANDIRMA TEST RAPORU
+==============================================================================
+Model Mimarisi   : DenseNet-121 (Asama 1 Siniflandirici) + TTA (5x Augmentasyon Ortalaması)
+En Iyi Val Skoru : Macro F1: %96.73 | Acc: %96.69
+Test Edilen Vaka : Toplam 300 Kesit (Test Grubu 1: 200, Test Grubu 2: 100)
+TTA Stratejisi   : Orijinal + Yatay Ayna + +-10 Rotasyon + Kontrast (5x Soft Voting)
+------------------------------------------------------------------------------
+SINIF                      | ORNEK  | PRECISION  | RECALL (SENS)  | F1-SKOR   
+------------------------------------------------------------------------------
+Normal (İnme Yok)          | 137    | %91.18     | %90.51         | %90.84    
+İskemik İnme               | 81     | %84.21     | %79.01         | %81.53    
+Hemorajik İnme (Kanama)    | 82     | %93.18     | %100.00        | %96.47    
+------------------------------------------------------------------------------
+GENEL MACRO ORTALAMA       | 300    | %89.52     | %89.84         | %89.61    
+GENEL 3-SINIF DOGRULUK     | 300    | %90.00     (3 Sinifli Accuracy)
+==============================================================================
+IKILI (BINARY) INME TESPIT PERFORMANSI (Normal vs Inme Var)
+------------------------------------------------------------------------------
+  * Ikili Dogruluk (Binary Accuracy)    : %91.67
+  * Inme Duyarliligi (Sensitivity/Recall): %92.64
+  * Inme Kesinligi (Precision)          : %92.07
+  * Ikili F1-Skoru                      : %92.35
+------------------------------------------------------------------------------
+  * TTA Etkisi: Bu sonuclar 5x Test-Time Augmentation ile elde edilmistir.
+==============================================================================
