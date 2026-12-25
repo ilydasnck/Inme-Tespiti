@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Model checkpoint binaries
+models/*.pth
+models/*.pt
+models/*.ckpt
+
+# Raw and processed image datasets
+data/raw/
+data/processed/images/
+data/processed/masks/
+data/*.zip
+data/test/oturum*/images/
+data/test/oturum*/masks/
+data/test/oturum*/overlays/
+data/test/oturum*/dicom/
+
+# External source dataset images
+/YarısmaVeriSeti_*/
